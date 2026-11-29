@@ -27,7 +27,7 @@ ib-database = { path = "crates/database" }
 ib-frontend = { path = "crates/frontend" }
 
 # Error handling
-anyhow = "1.0.104"
+anyhow = "1.0.105"
 thiserror = "2.0.21"
 
 # Async
