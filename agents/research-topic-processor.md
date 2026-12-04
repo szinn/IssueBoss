@@ -6,7 +6,7 @@ description: |
   agents in parallel, synthesizes their outputs inline, and returns { frontmatter,
   findings } using ---FRONTMATTER--- / ---FINDINGS--- / ---END--- delimiters.
   Does not know whether it is operating in issue-bound or ad-hoc mode.
-model: inherit
+model: sonnet
 ---
 
 ## Purpose

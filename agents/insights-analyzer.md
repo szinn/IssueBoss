@@ -5,7 +5,7 @@ description: |
   decisions, constraints, technical specs, gotchas, and open questions.
   Receives file paths from insights-locator or caller. Does NOT locate files.
   Processes at most 5 documents; notes additional ones in synthesis.
-model: inherit
+model: sonnet
 ---
 
 ## Purpose

@@ -5,7 +5,7 @@ description: |
   Scans `.insights/searchable/` using Grep and Glob, categorizes results
   by document type, and returns corrected paths (searchable/ stripped).
   Use before dispatching insights-analyzer to identify which docs to read.
-model: inherit
+model: haiku
 ---
 
 ## Purpose

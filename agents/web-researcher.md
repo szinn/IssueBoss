@@ -6,7 +6,7 @@ description: |
   If the caller prompt includes the tag `#web-deep`, raises the fetch limit to 8–10 pages.
   Use for current documentation, API references, ecosystem research, or any question
   requiring up-to-date information from the web.
-model: inherit
+model: sonnet
 tools: WebSearch, WebFetch
 ---
 

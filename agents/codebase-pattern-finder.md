@@ -5,7 +5,7 @@ description: |
   usage examples, established conventions, test patterns, and similar implementations.
   Runs independently; does NOT require codebase-locator output. Dispatched in parallel
   with codebase-analyzer by research-topic-processor.
-model: inherit
+model: sonnet
 tools: Grep, Glob, Read
 ---
 

@@ -6,7 +6,7 @@ description: |
   Returns a categorized file map (implementation, tests, config, docs, entry points)
   with no file reads. Use before dispatching codebase-analyzer to identify which
   files to examine.
-model: inherit
+model: haiku
 tools: Grep, Glob, mcp__tokensave__tokensave_status, mcp__tokensave__tokensave_context, mcp__tokensave__tokensave_search
 ---
 

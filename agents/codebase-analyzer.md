@@ -5,7 +5,7 @@ description: |
   works, with precise file:line references. Traces data flow, identifies entry points,
   and surfaces implications and open questions relevant to the research topic.
   Use after codebase-locator has identified the relevant file paths.
-model: inherit
+model: sonnet
 tools: Read, Grep, Glob
 ---
 
