@@ -8,4 +8,4 @@
 "colima" = "0.10.3"
 "git-cliff" = "2.14.2"
 "prettier" = "3.10.2"
-"protobuf" = "36.2"
+"protobuf" = "37.0"
