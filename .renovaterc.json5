@@ -54,6 +54,14 @@
       }
     },
     {
+      matchManagers: ["cargo"],
+      matchPackageNames: ["testcontainers", "testcontainers-modules"],
+      groupName: "testcontainers",
+      group: {
+        commitMessageTopic: "testcontainers crates"
+      }
+    },
+    {
       matchUpdateTypes: ["major"],
       labels: ["type/major"],
       semanticCommitType: "feat!"
