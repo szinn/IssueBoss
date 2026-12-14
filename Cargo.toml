@@ -78,8 +78,8 @@ sha2 = "0.11.2"
 mockall = "0.15.0"
 temp-env = "0.3.6"
 tempfile = "3.27.0"
-testcontainers = "0.27.3"
-testcontainers-modules = { version = "0.15.0", features = ["postgres"] }
+testcontainers = "0.29.2"
+testcontainers-modules = { version = "0.16.0", features = ["postgres"] }
 
 # Serialization
 serde = { version = "1.0.229", features = ["derive"] }
