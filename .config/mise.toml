@@ -3,7 +3,7 @@
 "cargo:cargo-audit" = "0.23.0"
 "cargo:cargo-deny" = "0.22.3"
 "cargo:cargo-insta" = "1.49.0"
-"cargo:cargo-nextest" = "0.9.152"
+"cargo:cargo-nextest" = "0.9.154"
 "cargo:mdbook" = "0.5.4"
 "colima" = "0.10.3"
 "git-cliff" = "2.14.2"
