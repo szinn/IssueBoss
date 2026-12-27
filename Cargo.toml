@@ -28,11 +28,11 @@ ib-frontend = { path = "crates/frontend" }
 
 # Error handling
 anyhow = "1.0.105"
-thiserror = "2.0.21"
+thiserror = "2.0.24"
 
 # Async
 async-trait = "0.1.95"
-tokio = { version = "1.54.2", default-features = false, features = ["full"] }
+tokio = { version = "1.55.0", default-features = false, features = ["full"] }
 tokio-graceful-shutdown = "0.20.0"
 
 # Identifiers
@@ -48,7 +48,7 @@ config = "0.15.27"
 # Utility
 chrono = { version = "0.4.46", features = ["serde"] }
 derive_builder = "0.20.2"
-mimalloc = "0.1.52"
+mimalloc = "3.7.3"
 
 # Logging
 log = "0.4.35"
@@ -118,7 +118,7 @@ sqlx = "0.9.1"
 clap = { version = "4.6.10", features = ["cargo", "derive", "env"] }
 
 # MCP
-rmcp = { version = "3.16.0", features = [
+rmcp = { version = "3.17.0", features = [
     "server",
     "macros",
     "transport-streamable-http-server",
